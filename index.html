@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nafozz Mart</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+Antique:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body img-src="Assets/background.jpg">
+  <main class="page-shell">
+    <div class="ambient ambient-one"></div>
+    <div class="ambient ambient-two"></div>
+
+    <button class="switch-link" id="switchTop" type="button">REGISTER</button>
+
+    <section class="auth-card" aria-label="Account access" >
+      <div class="visual-panel" ">
+        <div class="visual-overlay"></div>
+        <div class="visual-copy">
+          <span class="eyebrow">WELCOME TO</span>
+          <h1>Nafozz Mart</h1>
+          <p>Everything you need,<br>all in one place.</p>
+        </div>
+        <span class="visual-caption">Discover more. Live better.</span>
+      </div>
+
+      <div class="form-panel">
+        <form id="loginForm" class="auth-form active" novalidate>
+          <h2>Log in to Nafozz Mart</h2>
+          <p class="subheading">Welcome back! Please enter your details.</p>
+
+          <label for="loginUsername">USERNAME</label>
+          <input id="loginUsername" type="text" placeholder="Enter your username" required>
+          
+          <label for="loginEmail">EMAIL ADDRESS</label>
+          <input id="loginEmail" type="email" placeholder="john.doe@email.com" required>
+
+          
+          <label for="loginPassword">PASSWORD</label>
+          <input id="loginPassword" type="password" placeholder="Enter your password" required>
+
+          <label for = "confirmPassword">CONFIRM PASSWORD</label>
+          <input id="confirmPassword" type="password" placeholder="Confirm your password" required>
+
+          <div class="form-options">
+            <label class="check-label"><input type="checkbox"> <span>Remember me</span></label>
+            <a href="#" class="text-link">Forgot password?</a>
+          </div>
+
+          <button class="primary-btn" type="submit">LOGIN</button>
+          <div class="separator"><span>OR</span></div>
+          <div class="social-row" aria-label="Social login options">
+            <button type="button" class="social-btn" aria-label="Continue with Google"><img src="Assets/google.png" alt="Google"> </button>
+            <button type="button" class="social-btn apple" aria-label="Continue with Apple"><img src="Assets/apple.png" alt="Apple"> </button>
+            <button type="button" class="social-btn facebook" aria-label="Continue with Facebook"><img src="Assets/facebook.png" alt="Facebook"> </button>
+          </div>
+          <p class="switch-text">Don't have an account? <button type="button" class="inline-switch" id="toRegister">Register</button></p>
+        </form>
+
+        <form id="registerForm" class="auth-form" novalidate>
+          <h2>Registration</h2>
+          <p class="subheading">Create your Nafozz Mart account.</p>
+
+          <label for="fullName">FULL NAME</label>
+          <input id="fullName" type="text" placeholder="John Doe" required>
+
+          <label for="registerEmail">EMAIL ADDRESS</label>
+          <input id="registerEmail" type="email" placeholder="john.doe@email.com" required>
+
+          <label for="registerPassword">PASSWORD</label>
+          <input id="registerPassword" type="password" placeholder="Create a password" minlength="8" required>
+
+          <label for="confirmPassword">CONFIRM PASSWORD</label>
+          <input id="confirmPassword" type="password" placeholder="Confirm your password" minlength="8" required>
+
+          <label class="check-label terms"><input id="agreeTerms" type="checkbox" required> <span>I agree to the Terms &amp; Conditions</span></label>
+
+          <button class="primary-btn register-submit" type="submit">CREATE ACCOUNT</button>
+          <div class="separator"><span>OR</span></div>
+          <div class="social-row" aria-label="Social sign up options">
+            <button type="button" class="social-btn" aria-label="Sign up with Google">G</button>
+            <button type="button" class="social-btn apple" aria-label="Sign up with Apple">●</button>
+            <button type="button" class="social-btn facebook" aria-label="Sign up with Facebook">f</button>
+          </div>
+          <p class="switch-text">Already have an account? <button type="button" class="inline-switch" id="toLogin">Login</button></p>
+        </form>
+      </div>
+    </section>
+
+    <p class="copyright">© 2026 Nafozz Mart. All rights reserved.</p>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
